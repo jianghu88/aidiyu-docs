@@ -16,6 +16,20 @@ export default defineConfig({
     sidebar: [
       { text: '介绍', link: '/intro' },
       { text: '快速开始', link: '/getting-started' },
+      {
+        text: '指南',
+        items: [
+          { text: '这是什么', link: '/guide/what-is-this' },
+          { text: '如何使用', link: '/guide/how-to-use' },
+          { text: '目录结构', link: '/guide/structure' },
+        ]
+      },
+      {
+        text: '进阶',
+        items: [
+          { text: '部署说明', link: '/advanced/deployment' },
+        ]
+      },
     ],
 
     editLink: {
