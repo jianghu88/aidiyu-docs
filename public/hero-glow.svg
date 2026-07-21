@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c7cf0" stop-opacity="0.3"/>
+      <stop offset="40%" stop-color="#7c7cf0" stop-opacity="0.12"/>
+      <stop offset="70%" stop-color="#f0c87c" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#7c7cf0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <circle cx="200" cy="200" r="180" fill="url(#glow)" filter="url(#blur)"/>
+  <circle cx="160" cy="180" r="3" fill="#7c7cf0" opacity="0.4">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="240" cy="220" r="2" fill="#f0c87c" opacity="0.3">
+    <animate attributeName="opacity" values="0.1;0.5;0.1" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="180" cy="250" r="2.5" fill="#7c7cf0" opacity="0.3">
+    <animate attributeName="opacity" values="0.15;0.5;0.15" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="220" cy="160" r="1.5" fill="#f0c87c" opacity="0.2">
+    <animate attributeName="opacity" values="0.1;0.4;0.1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
