@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  srcDir: 'docs',
   title: 'aidiyu.com',
   description: '文档站点',
   lang: 'zh-CN',
