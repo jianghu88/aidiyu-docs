@@ -26,17 +26,11 @@ export default defineConfig({
         ]
       },
       {
-        text: '低语',
+        text: '工具即延伸',
         items: [
           { text: '关于这个站', link: '/low-language/about-site' },
           { text: '部署说明', link: '/low-language/deployment' },
           { text: '道德经第58章', link: '/low-language/daodejing-58' },
-        ]
-      },
-      {
-        text: '实践',
-        items: [
-          { text: 'ERP 公式导出', link: '/practice/erp-formulas' },
         ]
       },
     ],
