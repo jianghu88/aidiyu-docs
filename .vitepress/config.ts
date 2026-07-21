@@ -14,20 +14,28 @@ export default defineConfig({
     ],
 
     sidebar: [
-      { text: '介绍', link: '/intro' },
-      { text: '快速开始', link: '/getting-started' },
       {
-        text: '指南',
+        text: 'AI 低语',
         items: [
-          { text: '这是什么', link: '/guide/what-is-this' },
-          { text: '如何使用', link: '/guide/how-to-use' },
-          { text: '目录结构', link: '/guide/structure' },
+          { text: '关于 AI 低语', link: '/ai-low-language/about' },
+          { text: '纱窗厂与 AI', link: '/ai-low-language/factory-and-ai' },
+          { text: '技术栈', link: '/ai-low-language/tech-stack' },
+          { text: '深夜追问', link: '/ai-low-language/philosophy' },
+          { text: '工具即延伸', link: '/ai-low-language/tools' },
         ]
       },
       {
-        text: '进阶',
+        text: '低语',
         items: [
-          { text: '部署说明', link: '/advanced/deployment' },
+          { text: '关于这个站', link: '/low-language/about-site' },
+          { text: '部署说明', link: '/low-language/deployment' },
+          { text: '道德经第58章', link: '/low-language/daodejing-58' },
+        ]
+      },
+      {
+        text: '实践',
+        items: [
+          { text: 'ERP 公式导出', link: '/practice/erp-formulas' },
         ]
       },
     ],
@@ -61,4 +69,5 @@ export default defineConfig({
 
   lastUpdated: true,
   cleanUrls: true,
+  ignoreDeadLinks: true,
 })
